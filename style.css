@@ -1,0 +1,8 @@
+ html, body { margin:0; font-family:sans-serif; }
+    #kontener { display:flex; gap:20px; padding:10px; align-items:flex-start; }
+    #map, #targetCanvas { border:2px solid #444; }
+    #map { width:600px; height:400px; }
+    #targetCanvas { width:600px; height:400px; }
+    #puzzleContainer { margin-top:20px; display:flex; flex-wrap:wrap; gap:5px; width:620px; }
+    #puzzleContainer img { width:150px; height:100px; border:1px solid #999; cursor:grab; }
+    #puzzleContainer img:active { cursor:grabbing; }

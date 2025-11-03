@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>Lokalizacja JS</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://api.mapbox.com/mapbox.js/plugins/leaflet-image/v0.0.4/leaflet-image.js"></script>
+  <script defer src="includes.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="getLocation">Moja lokalizacja</button>
+  <div id="positionInfo">
+    <strong>Latitude:</strong> <span id="latitude"></span><br>
+    <strong>Longitude:</strong> <span id="longitude"></span><br>
+  </div>
+  <button id="snap">Pobierz mapę</button>
+  <div id="kontener">
+    <div id="map"></div>
+    <canvas id="targetCanvas" width="650" height="450"></canvas>
+  </div>
+
+  <div id="puzzleContainer"></div>
+</body>
+</html>
